@@ -1,25 +1,15 @@
 {
-   "date_update": "29 Dec 2026 23:41 UTC",
+   "date_update": "30 Dec 2026 17:00 UTC",
    "values": [
       {
          "Nombre": "SurSort Media Manager - 6 Months License",
          "Informacion": "",
          "Desde": "",
-         "Hasta": "2026/12/30 09:00",
+         "Hasta": "2026/12/31 09:00",
          "URL": "https://www.bitsdujour.com/software/sursort-media-manager-lifetime-plan-6-months-license/in=today-100-percent",
          "IMG": "https://bitsdujourblob.blob.core.windows.net/software/screenshot/sursort-media-manager-lifetime-plan-6-months-license-sbaw3.png",
          "Distribuidora": "BitsDuJour",
-         "Borde": "border-image: linear-gradient(to right, red 65%, yellow 65%) 1;"
-      },
-      {
-         "Nombre": "The Survivalists",
-         "Informacion": "The Survivalists",
-         "Desde": "2026/12/29",
-         "Hasta": "2026/12/30 17:00",
-         "URL": "https://store.epicgames.com/p/the-survivalists-a43bfc",
-         "IMG": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png",
-         "Distribuidora": "Epic Game",
-         "Borde": "border-image: linear-gradient(to right, red 32%, yellow 32%) 1;"
+         "Borde": "border-image: linear-gradient(to right, red 38%, yellow 38%) 1;"
       },
       {
          "Nombre": "OneHr Christmas by Maynemotions Studios",
@@ -29,7 +19,17 @@
          "URL": "https://maynemotions-studios.itch.io/onehr-christmas",
          "IMG": "https://img.itch.zone/aW1hZ2UvNDE0NzkxMC8yNDcyNDUxMC5qcGc=/347x500/9hYR7B.jpg",
          "Distribuidora": "Itch io",
-         "Borde": "border-color: #00ff00;"
+         "Borde": "border-image: linear-gradient(to right, red 22%, yellow 22%) 1;"
+      },
+      {
+         "Nombre": "Another Crab's Treasure",
+         "Informacion": "Another Crab's Treasure",
+         "Desde": "2026/12/30",
+         "Hasta": "2026/12/31 17:00",
+         "URL": "https://store.epicgames.com/p/another-crabs-treasure-643c46",
+         "IMG": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg",
+         "Distribuidora": "Epic Game",
+         "Borde": "border-image: linear-gradient(to right, red 4%, yellow 4%) 1;"
       },
       {
          "Nombre": "jamtulo by JJBEATS",
@@ -112,6 +112,16 @@
          "Borde": "border-color: #00ff00;"
       },
       {
+         "Nombre": "Experience Windows 12 Pro . by ahmedpro10",
+         "Informacion": "Windows 12 experience: This project is not intended to infringe on Microsoft's copyrights, with all due respect to them. It's just a Windows 12 experience, getting the most advanced apps, new and impressive designs, a project run with Microsoft's approval, with respect to Itch.io and Microsoft. This is a project to try it yourself\u2014you'll find another .exe file, which is the file to open the app, built using Godot. Rate me and tell me, do you want me to make the game free for a limited time? And maybe Itch.io will offer a discount on my app at some point.",
+         "Desde": "",
+         "Hasta": "2027/01/02 08:08",
+         "URL": "https://ahmedpro10.itch.io/windows12pro",
+         "IMG": "https://img.itch.zone/aW1hZ2UvNTgzNzgyNC8zNTQwMjI1MC5wbmc=/347x500/XIAEPN.png",
+         "Distribuidora": "Itch io",
+         "Borde": "border-color: #00ff00;"
+      },
+      {
          "Nombre": "Train Sim World\u00ae 7: Metrolink Holiday Train Pack",
          "Informacion": "This content requires the base game Train Sim World\u00ae 7 on Steam in order to play.",
          "Desde": "",
@@ -119,6 +129,56 @@
          "URL": "https://store.steampowered.com/app/4680240/",
          "IMG": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4680240/e932b5f635618128a67cc28aeb85d054eadf0ed4/header.jpg?t=1797532564",
          "Distribuidora": "Steam",
+         "Borde": "border-color: #00ff00;"
+      },
+      {
+         "Nombre": "Gus's Card Shop by xzgur",
+         "Informacion": "Open booster packs, keep the ones you love, sell the rest.A cozy trading card shop simulator in pixel art, with a story and an ending.",
+         "Desde": "",
+         "Hasta": "2027/01/05 19:00",
+         "URL": "https://xzgur.itch.io/gus-card-shop",
+         "IMG": "https://img.itch.zone/aW1hZ2UvNTgxMDE2MC8zNTMzNjg0NC5wbmc=/347x500/h0PRzZ.png",
+         "Distribuidora": "Itch io",
+         "Borde": "border-color: #00ff00;"
+      },
+      {
+         "Nombre": "Primal Slideee Mayhem by Hobakba Games",
+         "Informacion": "With over 50,000 players worldwide, the arcade racing game Primal Slideee is back, bigger, faster, and more chaotic than ever!",
+         "Desde": "",
+         "Hasta": "2027/01/05 19:00",
+         "URL": "https://hobakbagames.itch.io/primalslideee-mayhem",
+         "IMG": "https://img.itch.zone/aW1hZ2UvNTgzMzg3OC8zNTM3NjExNy5qcGc=/347x500/BYMBlA.jpg",
+         "Distribuidora": "Itch io",
+         "Borde": "border-color: #00ff00;"
+      },
+      {
+         "Nombre": "Echo Cave by Miraziz Alizade",
+         "Informacion": "Down in Echo Cave it is completely dark. Shout, and for one moment you see everything. And then the thing that ate a whole town's voices knows exactly where you are.",
+         "Desde": "",
+         "Hasta": "2027/01/05 19:00",
+         "URL": "https://mirazizalizadegmailcom.itch.io/echo-cave",
+         "IMG": "https://img.itch.zone/aW1hZ2UvNTgzMjk4Ni8zNTM3MTIyMC5wbmc=/347x500/PWqviK.png",
+         "Distribuidora": "Itch io",
+         "Borde": "border-color: #00ff00;"
+      },
+      {
+         "Nombre": "Lantern Oath by Miraziz Alizade",
+         "Informacion": "The road lanterns have gone out, and things are coming up the road. Take the oath, pick a role and light them again, alone or with up to three friends.",
+         "Desde": "",
+         "Hasta": "2027/01/05 19:00",
+         "URL": "https://mirazizalizadegmailcom.itch.io/lantern-oath",
+         "IMG": "https://img.itch.zone/aW1nLzM1NDIxMTQ4LnBuZw==/347x500/OHuLti.png",
+         "Distribuidora": "Itch io",
+         "Borde": "border-color: #00ff00;"
+      },
+      {
+         "Nombre": "Animal supermarket by TwistyMeat",
+         "Informacion": "Run a cosy corner shop for every kind of animal.",
+         "Desde": "",
+         "Hasta": "2027/01/05 19:00",
+         "URL": "https://twistymeat.itch.io/animal-supermarket",
+         "IMG": "https://img.itch.zone/aW1hZ2UvNTg0NDIzNC8zNTQ0NDIzMC5wbmc=/347x500/YpQ8H8.png",
+         "Distribuidora": "Itch io",
          "Borde": "border-color: #00ff00;"
       },
       {
@@ -148,6 +208,16 @@
          "Hasta": "2027/01/05 19:00",
          "URL": "https://monsteritos.itch.io/slash-carnival",
          "IMG": "https://img.itch.zone/aW1hZ2UvNTgyNjMzNi8zNTMyNTI5NS5wbmc=/347x500/qIknGC.png",
+         "Distribuidora": "Itch io",
+         "Borde": "border-color: #00ff00;"
+      },
+      {
+         "Nombre": "SCRIPT KITTY: CITYHAWK by THE PLAYFUL UNiVERSE",
+         "Informacion": "On Windows? Play it in your browser right now: scriptkittygame.com/play",
+         "Desde": "",
+         "Hasta": "2027/01/06 05:19",
+         "URL": "https://callmeplayful.itch.io/cityhawk",
+         "IMG": "https://img.itch.zone/aW1hZ2UvNTgyNzU1NS8zNTMzMjQzMS5naWY=/original/tyvz8q.gif",
          "Distribuidora": "Itch io",
          "Borde": "border-color: #00ff00;"
       },
@@ -188,6 +258,16 @@
          "Hasta": "2027/01/13 03:59",
          "URL": "https://maringruta.itch.io/she-lives-in-the-terrarium",
          "IMG": "https://img.itch.zone/aW1hZ2UvNTc4NDIxMy8zNTMzMjEyNy5wbmc=/347x500/sUEVUw.png",
+         "Distribuidora": "Itch io",
+         "Borde": "border-color: #00ff00;"
+      },
+      {
+         "Nombre": "Bullet Harvest - Windows Playtest by AdenLee",
+         "Informacion": "\uc67c\ucabd\uc5d4 \ub2e4 \uc775\uc740 \ubc00\ubc2d, \uc624\ub978\ucabd\uc5d4 \ubb34\uae30 \uc0c1\uc790. \uadf8 \uc0ac\uc774\ub85c \ubc8c\ub808 \ub5bc\uac00 \ubc00\ub824\uc635\ub2c8\ub2e4. Bullet Harvest\uc5d0\uc11c\ub294 \uc5b4\ub514\uc5d0 \ucd1d\uc744 \uc408\ub294\uc9c0\uac00 \uc7a0\uc2dc \ub4a4\uc758 \ud0c8\ucd9c \uacbd\ub85c\ub97c \uacb0\uc815\ud569\ub2c8\ub2e4.",
+         "Desde": "",
+         "Hasta": "2027/01/13 14:33",
+         "URL": "https://adenlee.itch.io/bullet-harvest-windows-playtest",
+         "IMG": "https://img.itch.zone/aW1hZ2UvNTgxOTQwNC8zNTI4MDk2Ny5wbmc=/347x500/sAmefT.png",
          "Distribuidora": "Itch io",
          "Borde": "border-color: #00ff00;"
       },
