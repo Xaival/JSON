@@ -1,36 +1,6 @@
 {
-   "date_update": "30 Dec 2026 17:00 UTC",
+   "date_update": "31 Dec 2026 17:00 UTC",
    "values": [
-      {
-         "Nombre": "SurSort Media Manager - 6 Months License",
-         "Informacion": "",
-         "Desde": "",
-         "Hasta": "2026/12/31 09:00",
-         "URL": "https://www.bitsdujour.com/software/sursort-media-manager-lifetime-plan-6-months-license/in=today-100-percent",
-         "IMG": "https://bitsdujourblob.blob.core.windows.net/software/screenshot/sursort-media-manager-lifetime-plan-6-months-license-sbaw3.png",
-         "Distribuidora": "BitsDuJour",
-         "Borde": "border-image: linear-gradient(to right, red 38%, yellow 38%) 1;"
-      },
-      {
-         "Nombre": "OneHr Christmas by Maynemotions Studios",
-         "Informacion": "\u00a1Esta Navidad ser\u00e1s Pap\u00e1 Noel! Todas las entregas de regalos llegan tarde y tienes 1 hora para entregar todos los regalos.",
-         "Desde": "",
-         "Hasta": "2026/12/31 12:45",
-         "URL": "https://maynemotions-studios.itch.io/onehr-christmas",
-         "IMG": "https://img.itch.zone/aW1hZ2UvNDE0NzkxMC8yNDcyNDUxMC5qcGc=/347x500/9hYR7B.jpg",
-         "Distribuidora": "Itch io",
-         "Borde": "border-image: linear-gradient(to right, red 22%, yellow 22%) 1;"
-      },
-      {
-         "Nombre": "Another Crab's Treasure",
-         "Informacion": "Another Crab's Treasure",
-         "Desde": "2026/12/30",
-         "Hasta": "2026/12/31 17:00",
-         "URL": "https://store.epicgames.com/p/another-crabs-treasure-643c46",
-         "IMG": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg",
-         "Distribuidora": "Epic Game",
-         "Borde": "border-image: linear-gradient(to right, red 4%, yellow 4%) 1;"
-      },
       {
          "Nombre": "jamtulo by JJBEATS",
          "Informacion": "Nos llev\u00f3 30 minutos hacer este juego, no esperes demasiado.",
@@ -39,7 +9,7 @@
          "URL": "https://jjbeats99.itch.io/jamtulo",
          "IMG": "https://img.itch.zone/aW1nLzE2MzQ1OTU4LnBuZw==/347x500/OAicsH.png",
          "Distribuidora": "Itch io",
-         "Borde": "border-color: #00ff00;"
+         "Borde": "border-image: linear-gradient(to right, red 80%, yellow 80%) 1;"
       },
       {
          "Nombre": "Chroma by Atelier Lumen",
@@ -59,7 +29,7 @@
          "URL": "https://krunchyfriedgames.itch.io/bunny-hill-horror",
          "IMG": "https://img.itch.zone/aW1hZ2UvNTAxOTIyLzI1OTc2ODEucG5n/347x500/uATBvN.png",
          "Distribuidora": "Itch io",
-         "Borde": "border-color: #00ff00;"
+         "Borde": "border-image: linear-gradient(to right, red 67%, yellow 67%) 1;"
       },
       {
          "Nombre": "Bunny Hill Horror: Bunny Boiler by Krunchy Fried Games",
@@ -69,7 +39,7 @@
          "URL": "https://krunchyfriedgames.itch.io/bunny-hill-horror-bunny-boiler",
          "IMG": "https://img.itch.zone/aW1hZ2UvNzkwNzU0LzQ0Mjc2NDQuanBn/347x500/B16Bli.jpg",
          "Distribuidora": "Itch io",
-         "Borde": "border-color: #00ff00;"
+         "Borde": "border-image: linear-gradient(to right, red 67%, yellow 67%) 1;"
       },
       {
          "Nombre": "Krunchy Fried Games Kollection by Krunchy Fried Games",
@@ -79,7 +49,7 @@
          "URL": "https://krunchyfriedgames.itch.io/krunchy-fried-games-kollection",
          "IMG": "https://img.itch.zone/aW1hZ2UvMjkxODI3OC8xNzUyMDA0NC5wbmc=/347x500/NPMwXO.png",
          "Distribuidora": "Itch io",
-         "Borde": "border-color: #00ff00;"
+         "Borde": "border-image: linear-gradient(to right, red 67%, yellow 67%) 1;"
       },
       {
          "Nombre": "Witches and Bandits and Swords (Oh My) by Krunchy Fried Games",
@@ -89,7 +59,17 @@
          "URL": "https://krunchyfriedgames.itch.io/witches-and-bandits-and-swords-oh-my",
          "IMG": "https://img.itch.zone/aW1hZ2UvMTg4NTc3Lzg4NDQ4MS5qcGc=/347x500/2Oaqw3.jpg",
          "Distribuidora": "Itch io",
-         "Borde": "border-color: #00ff00;"
+         "Borde": "border-image: linear-gradient(to right, red 67%, yellow 67%) 1;"
+      },
+      {
+         "Nombre": "AOMEI Christmas Giveaway",
+         "Informacion": "The Biggest Christmas Carnival Giveaway",
+         "Desde": "",
+         "Hasta": "2027/01/01 09:00",
+         "URL": "https://www.bitsdujour.com/software/aomei-christmas-giveaway/in=today-100-percent",
+         "IMG": "https://bitsdujourblob.blob.core.windows.net/software/screenshot/aomei-christmas-giveaway-mmjqu.png",
+         "Distribuidora": "BitsDuJour",
+         "Borde": "border-image: linear-gradient(to right, red 38%, yellow 38%) 1;"
       },
       {
          "Nombre": "Actuarially, What Have I Learned!(PC) by Teddy_He",
@@ -99,7 +79,17 @@
          "URL": "https://teddy-he.itch.io/actuarially-what-have-i-learnedpc",
          "IMG": "https://img.itch.zone/aW1hZ2UvNTgyMTI2Ni8zNTI5NDgyMC5qcGc=/347x500/vd%2FE1O.jpg",
          "Distribuidora": "Itch io",
-         "Borde": "border-color: #00ff00;"
+         "Borde": "border-image: linear-gradient(to right, red 21%, yellow 21%) 1;"
+      },
+      {
+         "Nombre": "DEADBALL by Wiktor Games",
+         "Informacion": "DEADBALL is a dark, skill-based psychological horror game about shooting basketballs into a single hoop to satisfy the stranger sitting beside a cramped forest court. The gate is locked.",
+         "Desde": "",
+         "Hasta": "2027/01/01 15:06",
+         "URL": "https://wiktor-games.itch.io/deadball",
+         "IMG": "https://img.itch.zone/aW1hZ2UvNTg2MjQ3Ny8zNTU3MDUwMy5wbmc=/347x500/56Qm1X.png",
+         "Distribuidora": "Itch io",
+         "Borde": "border-image: linear-gradient(to right, red 12%, yellow 12%) 1;"
       },
       {
          "Nombre": "Spellsmith: Cook the Ash King by AreWeUpYet",
@@ -108,6 +98,16 @@
          "Hasta": "2027/01/01 20:41",
          "URL": "https://areweupyet.itch.io/spellsmith",
          "IMG": "https://img.itch.zone/aW1hZ2UvNTgyODI2Ni8zNTM0MTIxNS5wbmc=/347x500/aOUTUj.png",
+         "Distribuidora": "Itch io",
+         "Borde": "border-color: #00ff00;"
+      },
+      {
+         "Nombre": "Lightorium by Iago Lorencini Oliveira",
+         "Informacion": "Our first colony had a lovely view of the stars. Briefly.",
+         "Desde": "",
+         "Hasta": "2027/01/02 03:59",
+         "URL": "https://sio-iago.itch.io/lightorium",
+         "IMG": "https://img.itch.zone/aW1hZ2UvNTg1MTMwNC8zNTQ5MjI5Mi5qcGc=/347x500/Gan5OS.jpg",
          "Distribuidora": "Itch io",
          "Borde": "border-color: #00ff00;"
       },
@@ -122,6 +122,16 @@
          "Borde": "border-color: #00ff00;"
       },
       {
+         "Nombre": "Bone Colletions by No Pulse Creations",
+         "Informacion": "In the low town, everybody owes. The Court keeps the ledger, and the ledger is never wrong. When a debt falls due, the Court sends the Juicemen: hangmen, barbers, butchers, bagmen and worse.",
+         "Desde": "",
+         "Hasta": "2027/01/03 19:07",
+         "URL": "https://no-pulse-solutions.itch.io/bone-colletions",
+         "IMG": "https://img.itch.zone/aW1hZ2UvNTg0NzYxMy8zNTQ2NTc5NS5wbmc=/347x500/OM%2FYvz.png",
+         "Distribuidora": "Itch io",
+         "Borde": "border-color: #00ff00;"
+      },
+      {
          "Nombre": "Train Sim World\u00ae 7: Metrolink Holiday Train Pack",
          "Informacion": "This content requires the base game Train Sim World\u00ae 7 on Steam in order to play.",
          "Desde": "",
@@ -129,6 +139,56 @@
          "URL": "https://store.steampowered.com/app/4680240/",
          "IMG": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4680240/e932b5f635618128a67cc28aeb85d054eadf0ed4/header.jpg?t=1797532564",
          "Distribuidora": "Steam",
+         "Borde": "border-color: #00ff00;"
+      },
+      {
+         "Nombre": "DEAD MAN WALKING by 9mjo",
+         "Informacion": "It's a rainy night in the city. Colt used to be a detective. Now he lives alone, sleeps badly, and only wants something to eat and a cold beer.",
+         "Desde": "",
+         "Hasta": "2027/01/05 19:00",
+         "URL": "https://9mjo.itch.io/dead-man-walking",
+         "IMG": "https://img.itch.zone/aW1hZ2UvNTc3MDczMi8zNTQyMzQ1Ny5wbmc=/347x500/X3Ku48.png",
+         "Distribuidora": "Itch io",
+         "Borde": "border-color: #00ff00;"
+      },
+      {
+         "Nombre": "Deryadil by Shariwsha",
+         "Informacion": "deryadil (old Turkish): one whose heart is as wide as the sea.The sea does not return the favour.",
+         "Desde": "",
+         "Hasta": "2027/01/05 19:00",
+         "URL": "https://shariwsha.itch.io/deryadil",
+         "IMG": "https://img.itch.zone/aW1hZ2UvNTc1MTUxNy8zNTU0MjA5MS5wbmc=/347x500/r8GpP0.png",
+         "Distribuidora": "Itch io",
+         "Borde": "border-color: #00ff00;"
+      },
+      {
+         "Nombre": "1001 Lives by Bimi Cerika",
+         "Informacion": "----------------------------------------------------------------------------",
+         "Desde": "",
+         "Hasta": "2027/01/05 19:00",
+         "URL": "https://bimicerika.itch.io/1001-vies",
+         "IMG": "https://img.itch.zone/aW1hZ2UvMTM0NzYwMC8yMjk0NDI2OC5wbmc=/347x500/mSYISp.png",
+         "Distribuidora": "Itch io",
+         "Borde": "border-color: #00ff00;"
+      },
+      {
+         "Nombre": "Dead Lazy by PhilosophicalBrit",
+         "Informacion": "Tib would do anything to avoid doing anything.",
+         "Desde": "",
+         "Hasta": "2027/01/05 19:00",
+         "URL": "https://philosophicalbrit.itch.io/dead-lazy",
+         "IMG": "https://img.itch.zone/aW1hZ2UvNTg2MDY2MS8zNTU1NTQ0Ni5wbmc=/347x500/5k4RQK.png",
+         "Distribuidora": "Itch io",
+         "Borde": "border-color: #00ff00;"
+      },
+      {
+         "Nombre": "Yoiyami Mart by Miraziz Alizade",
+         "Informacion": "Midnight. Rain. A small konbini under Mount Fuji. You are the new clerk, and not every customer is alive.",
+         "Desde": "",
+         "Hasta": "2027/01/05 19:00",
+         "URL": "https://mirazizalizadegmailcom.itch.io/yoiyami-mart",
+         "IMG": "https://img.itch.zone/aW1hZ2UvNTg1NjQ1Ny8zNTU2NDQ0Ni5wbmc=/347x500/LqRPUc.png",
+         "Distribuidora": "Itch io",
          "Borde": "border-color: #00ff00;"
       },
       {
@@ -232,6 +292,26 @@
          "Borde": "border-color: #00ff00;"
       },
       {
+         "Nombre": "MeadowDream by BossDev",
+         "Informacion": "Meadowdream is a short, quiet first-person walking game with a low-poly, PSX-style look.",
+         "Desde": "",
+         "Hasta": "2027/01/06 23:20",
+         "URL": "https://hellbos.itch.io/meadow",
+         "IMG": "https://img.itch.zone/aW1hZ2UvNTg1MTQyOS8zNTQ5Mzc2MS5wbmc=/347x500/hXlvoG.png",
+         "Distribuidora": "Itch io",
+         "Borde": "border-color: #00ff00;"
+      },
+      {
+         "Nombre": "PAYDAY 3",
+         "Informacion": "PAYDAY 3",
+         "Desde": "2026/12/31",
+         "Hasta": "2027/01/07 17:00",
+         "URL": "https://store.epicgames.com/p/payday-3",
+         "IMG": "https://cdn1.epicgames.com/spt-assets/9e95cc2275034ed6b2e3786f8d50110e/payday-3-xcwwt.jpg",
+         "Distribuidora": "Epic Game",
+         "Borde": "border-color: #00ff00;"
+      },
+      {
          "Nombre": "Ghostrunner 2",
          "Informacion": "Ghostrunner 2 es acci\u00f3n hardcore en primera persona con katanas en un mundo ciberpunk postapocal\u00edptico. Con lo que gust\u00f3 de Ghostrunner e incre\u00edbles batallas contra jefes, m\u00e1s habilidades, una historia interactiva, niveles en moto y m\u00e1s acci\u00f3n ciber ninja.",
          "Desde": "2026/12/10",
@@ -249,6 +329,26 @@
          "URL": "https://store.epicgames.com/p/sorry-were-closed-724c86",
          "IMG": "https://cdn1.epicgames.com/spt-assets/9ab7eaaeb2f041969b350955b789f0f7/sorry-were-closed-1orqh.png",
          "Distribuidora": "Epic Game",
+         "Borde": "border-color: #00ff00;"
+      },
+      {
+         "Nombre": "Ember Arc by tatianambsantos",
+         "Informacion": "A little flame swings from flower to flower. Let go when the hook glows, fly, and catch the next one. Climb to 100 metres before the dark catches up.",
+         "Desde": "",
+         "Hasta": "2027/01/08 03:59",
+         "URL": "https://tatianambsantos.itch.io/ember-arc",
+         "IMG": "https://img.itch.zone/aW1hZ2UvNTg2MTY5OS8zNTU2NzU0OS5wbmc=/347x500/zHYpLi.png",
+         "Distribuidora": "Itch io",
+         "Borde": "border-color: #00ff00;"
+      },
+      {
+         "Nombre": "OGG: Shoe Shop Days(PC) by Teddy_He",
+         "Informacion": "Every great business starts with a little shop and a dream.",
+         "Desde": "",
+         "Hasta": "2027/01/10 13:59",
+         "URL": "https://teddy-he.itch.io/ogg-shoe-shop-days-pc",
+         "IMG": "https://img.itch.zone/aW1hZ2UvNTg1NTAyNC8zNTUxOTQyNS5qcGVn/347x500/0OmyD0.jpeg",
+         "Distribuidora": "Itch io",
          "Borde": "border-color: #00ff00;"
       },
       {
