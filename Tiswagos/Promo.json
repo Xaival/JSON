@@ -1,16 +1,6 @@
 {
-   "date_update": "31 Dec 2026 17:00 UTC",
+   "date_update": "01 Jan 2027 17:00 UTC",
    "values": [
-      {
-         "Nombre": "jamtulo by JJBEATS",
-         "Informacion": "Nos llev\u00f3 30 minutos hacer este juego, no esperes demasiado.",
-         "Desde": "",
-         "Hasta": "2026/12/31 22:46",
-         "URL": "https://jjbeats99.itch.io/jamtulo",
-         "IMG": "https://img.itch.zone/aW1nLzE2MzQ1OTU4LnBuZw==/347x500/OAicsH.png",
-         "Distribuidora": "Itch io",
-         "Borde": "border-image: linear-gradient(to right, red 80%, yellow 80%) 1;"
-      },
       {
          "Nombre": "Chroma by Atelier Lumen",
          "Informacion": "\ud83c\udfa8 Le monde a perdu ses couleurs. Tire-les.",
@@ -19,77 +9,7 @@
          "URL": "https://atelier-lumen.itch.io/chroma",
          "IMG": "https://img.itch.zone/aW1hZ2UvNTgyMzc0Ny8zNTMyNDUyMy5wbmc=/347x500/JH1pe5.png",
          "Distribuidora": "Itch io",
-         "Borde": "border-color: #00ff00;"
-      },
-      {
-         "Nombre": "Bunny Hill Horror by Krunchy Fried Games",
-         "Informacion": "Actualizaci\u00f3n: El cap\u00edtulo final: Bunny Hill Horror: Bunny Boiler, \u00a1ahora en itch.io!",
-         "Desde": "",
-         "Hasta": "2027/01/01 01:59",
-         "URL": "https://krunchyfriedgames.itch.io/bunny-hill-horror",
-         "IMG": "https://img.itch.zone/aW1hZ2UvNTAxOTIyLzI1OTc2ODEucG5n/347x500/uATBvN.png",
-         "Distribuidora": "Itch io",
-         "Borde": "border-image: linear-gradient(to right, red 67%, yellow 67%) 1;"
-      },
-      {
-         "Nombre": "Bunny Hill Horror: Bunny Boiler by Krunchy Fried Games",
-         "Informacion": "Oswald Mandias es un hombre con una misi\u00f3n: arrastrar al pa\u00eds pataleando y gritando de regreso a los d\u00edas de gloria de anta\u00f1o, donde un caballero pod\u00eda confiar en los valores probados por el tiempo de la caballerosidad, la crianza y la clase. Armado con zombis feroces, una reserva de productos farmac\u00e9uticos muy cuestionables y una voluntad de hierro, te ha reclutado para hacer realidad sus planes.",
-         "Desde": "",
-         "Hasta": "2027/01/01 01:59",
-         "URL": "https://krunchyfriedgames.itch.io/bunny-hill-horror-bunny-boiler",
-         "IMG": "https://img.itch.zone/aW1hZ2UvNzkwNzU0LzQ0Mjc2NDQuanBn/347x500/B16Bli.jpg",
-         "Distribuidora": "Itch io",
-         "Borde": "border-image: linear-gradient(to right, red 67%, yellow 67%) 1;"
-      },
-      {
-         "Nombre": "Krunchy Fried Games Kollection by Krunchy Fried Games",
-         "Informacion": "Esta 'kollection' contiene las tres aventuras de novelas visuales de Krunchy Fried Games, as\u00ed como una demostraci\u00f3n de la pr\u00f3xima aventura point and click Five Day Detective, una banda sonora exclusiva y algunas divagaciones del escritor Dom.",
-         "Desde": "",
-         "Hasta": "2027/01/01 01:59",
-         "URL": "https://krunchyfriedgames.itch.io/krunchy-fried-games-kollection",
-         "IMG": "https://img.itch.zone/aW1hZ2UvMjkxODI3OC8xNzUyMDA0NC5wbmc=/347x500/NPMwXO.png",
-         "Distribuidora": "Itch io",
-         "Borde": "border-image: linear-gradient(to right, red 67%, yellow 67%) 1;"
-      },
-      {
-         "Nombre": "Witches and Bandits and Swords (Oh My) by Krunchy Fried Games",
-         "Informacion": "Witches and Bandits and Swords (Oh My) es un juego de novela gr\u00e1fica de elecci\u00f3n de aventuras solo para mouse en el que debes explorar bosques peligrosos, salvar a tus amigos de una conspiraci\u00f3n pirata y evitar a un b\u00e1rbaro particularmente extra\u00f1o que quiere hacer cosas desagradables con tus blandas entra\u00f1as.",
-         "Desde": "",
-         "Hasta": "2027/01/01 01:59",
-         "URL": "https://krunchyfriedgames.itch.io/witches-and-bandits-and-swords-oh-my",
-         "IMG": "https://img.itch.zone/aW1hZ2UvMTg4NTc3Lzg4NDQ4MS5qcGc=/347x500/2Oaqw3.jpg",
-         "Distribuidora": "Itch io",
-         "Borde": "border-image: linear-gradient(to right, red 67%, yellow 67%) 1;"
-      },
-      {
-         "Nombre": "AOMEI Christmas Giveaway",
-         "Informacion": "The Biggest Christmas Carnival Giveaway",
-         "Desde": "",
-         "Hasta": "2027/01/01 09:00",
-         "URL": "https://www.bitsdujour.com/software/aomei-christmas-giveaway/in=today-100-percent",
-         "IMG": "https://bitsdujourblob.blob.core.windows.net/software/screenshot/aomei-christmas-giveaway-mmjqu.png",
-         "Distribuidora": "BitsDuJour",
-         "Borde": "border-image: linear-gradient(to right, red 38%, yellow 38%) 1;"
-      },
-      {
-         "Nombre": "Actuarially, What Have I Learned!(PC) by Teddy_He",
-         "Informacion": "Welcome to Ostraylea State University, in the fictional city of Cydni. Experience university life as an international actuarial student, balancing demanding courses, casual jobs, friendships, finances and your future career.",
-         "Desde": "",
-         "Hasta": "2027/01/01 12:59",
-         "URL": "https://teddy-he.itch.io/actuarially-what-have-i-learnedpc",
-         "IMG": "https://img.itch.zone/aW1hZ2UvNTgyMTI2Ni8zNTI5NDgyMC5qcGc=/347x500/vd%2FE1O.jpg",
-         "Distribuidora": "Itch io",
-         "Borde": "border-image: linear-gradient(to right, red 21%, yellow 21%) 1;"
-      },
-      {
-         "Nombre": "DEADBALL by Wiktor Games",
-         "Informacion": "DEADBALL is a dark, skill-based psychological horror game about shooting basketballs into a single hoop to satisfy the stranger sitting beside a cramped forest court. The gate is locked.",
-         "Desde": "",
-         "Hasta": "2027/01/01 15:06",
-         "URL": "https://wiktor-games.itch.io/deadball",
-         "IMG": "https://img.itch.zone/aW1hZ2UvNTg2MjQ3Ny8zNTU3MDUwMy5wbmc=/347x500/56Qm1X.png",
-         "Distribuidora": "Itch io",
-         "Borde": "border-image: linear-gradient(to right, red 12%, yellow 12%) 1;"
+         "Borde": "border-image: linear-gradient(to right, red 75%, yellow 75%) 1;"
       },
       {
          "Nombre": "Spellsmith: Cook the Ash King by AreWeUpYet",
@@ -99,7 +19,7 @@
          "URL": "https://areweupyet.itch.io/spellsmith",
          "IMG": "https://img.itch.zone/aW1hZ2UvNTgyODI2Ni8zNTM0MTIxNS5wbmc=/347x500/aOUTUj.png",
          "Distribuidora": "Itch io",
-         "Borde": "border-color: #00ff00;"
+         "Borde": "border-image: linear-gradient(to right, red 89%, yellow 89%) 1;"
       },
       {
          "Nombre": "Lightorium by Iago Lorencini Oliveira",
@@ -109,7 +29,7 @@
          "URL": "https://sio-iago.itch.io/lightorium",
          "IMG": "https://img.itch.zone/aW1hZ2UvNTg1MTMwNC8zNTQ5MjI5Mi5qcGc=/347x500/Gan5OS.jpg",
          "Distribuidora": "Itch io",
-         "Borde": "border-color: #00ff00;"
+         "Borde": "border-image: linear-gradient(to right, red 58%, yellow 58%) 1;"
       },
       {
          "Nombre": "Experience Windows 12 Pro . by ahmedpro10",
@@ -119,6 +39,26 @@
          "URL": "https://ahmedpro10.itch.io/windows12pro",
          "IMG": "https://img.itch.zone/aW1hZ2UvNTgzNzgyNC8zNTQwMjI1MC5wbmc=/347x500/XIAEPN.png",
          "Distribuidora": "Itch io",
+         "Borde": "border-image: linear-gradient(to right, red 41%, yellow 41%) 1;"
+      },
+      {
+         "Nombre": "AOMEI Christmas Giveaway",
+         "Informacion": "The Biggest Christmas Carnival Giveaway",
+         "Desde": "",
+         "Hasta": "2027/01/02 09:00",
+         "URL": "https://www.bitsdujour.com/software/aomei-christmas-giveaway/in=today-100-percent",
+         "IMG": "https://bitsdujourblob.blob.core.windows.net/software/screenshot/aomei-christmas-giveaway-mmjqu.png",
+         "Distribuidora": "BitsDuJour",
+         "Borde": "border-image: linear-gradient(to right, red 38%, yellow 38%) 1;"
+      },
+      {
+         "Nombre": "Macrorit Disk Scanner Pro Edition",
+         "Informacion": "Portable tool that scans hard drives and SSDs for bad sectors, including several disks at the same time.",
+         "Desde": "",
+         "Hasta": "2027/01/03 08:00",
+         "URL": "https://sharewareonsale.com/s/free-macrorit-disk-scanner-pro-edition-100-discount",
+         "IMG": "https:/wp-content/uploads/2027/01/disk-scanner-v8-main.png?9848",
+         "Distribuidora": "SharewareOnSale",
          "Borde": "border-color: #00ff00;"
       },
       {
@@ -139,6 +79,26 @@
          "URL": "https://store.steampowered.com/app/4680240/",
          "IMG": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4680240/e932b5f635618128a67cc28aeb85d054eadf0ed4/header.jpg?t=1797532564",
          "Distribuidora": "Steam",
+         "Borde": "border-color: #00ff00;"
+      },
+      {
+         "Nombre": "Crookpenny\u2019s: Wizard Shop Simulator by K&T-Gaming",
+         "Informacion": "Barnaby Crookpenny opened a wand shop in 1312 to get out of a dinner party. The shop is still open, the party is still waiting, and now you have the keys.",
+         "Desde": "",
+         "Hasta": "2027/01/05 19:00",
+         "URL": "https://kt-gaming.itch.io/crookpennys-wizard-shop-simulator",
+         "IMG": "https://img.itch.zone/aW1hZ2UvNTg2NDgyMy8zNTYyMTA1My5wbmc=/347x500/9PUHP0.png",
+         "Distribuidora": "Itch io",
+         "Borde": "border-color: #00ff00;"
+      },
+      {
+         "Nombre": "Inkblind by TwistyMeat",
+         "Informacion": "The Ink Department went dark at midnight, and the night shift never came out.",
+         "Desde": "",
+         "Hasta": "2027/01/05 19:00",
+         "URL": "https://twistymeat.itch.io/inkblind",
+         "IMG": "https://img.itch.zone/aW1hZ2UvNTg4MDExOC8zNTY4NzQ3My5wbmc=/347x500/o8jF3x.png",
+         "Distribuidora": "Itch io",
          "Borde": "border-color: #00ff00;"
       },
       {
@@ -342,6 +302,16 @@
          "Borde": "border-color: #00ff00;"
       },
       {
+         "Nombre": "Unperson by Ferxas",
+         "Informacion": "MONTER\u00cdA, COLOMBIA. OCTOBER 2010.",
+         "Desde": "",
+         "Hasta": "2027/01/08 06:00",
+         "URL": "https://ferxas.itch.io/unperson",
+         "IMG": "https://img.itch.zone/aW1hZ2UvNTg3MzE1OS8zNTY1MDQwNC5qcGc=/347x500/qTT4%2Bn.jpg",
+         "Distribuidora": "Itch io",
+         "Borde": "border-color: #00ff00;"
+      },
+      {
          "Nombre": "OGG: Shoe Shop Days(PC) by Teddy_He",
          "Informacion": "Every great business starts with a little shop and a dream.",
          "Desde": "",
@@ -368,6 +338,36 @@
          "Hasta": "2027/01/13 14:33",
          "URL": "https://adenlee.itch.io/bullet-harvest-windows-playtest",
          "IMG": "https://img.itch.zone/aW1hZ2UvNTgxOTQwNC8zNTI4MDk2Ny5wbmc=/347x500/sAmefT.png",
+         "Distribuidora": "Itch io",
+         "Borde": "border-color: #00ff00;"
+      },
+      {
+         "Nombre": "Good Move by BossDev",
+         "Informacion": "GOOD MOVE is a calm, liminal first-person walking game.",
+         "Desde": "",
+         "Hasta": "2027/01/16 05:36",
+         "URL": "https://hellbos.itch.io/goodmove",
+         "IMG": "https://img.itch.zone/aW1hZ2UvNTg3MzE2Ni8zNTY0MjIzMy5wbmc=/347x500/tA2WBa.png",
+         "Distribuidora": "Itch io",
+         "Borde": "border-color: #00ff00;"
+      },
+      {
+         "Nombre": "Wrecking Word by Droid Dev Solutions",
+         "Informacion": "",
+         "Desde": "",
+         "Hasta": "2027/01/31 05:01",
+         "URL": "https://droid-dev-solutions.itch.io/wrecking-word",
+         "IMG": "https://img.itch.zone/aW1hZ2UvNTg2NzcxMy8zNTYwNDUzOC5wbmc=/347x500/rTzhr9.png",
+         "Distribuidora": "Itch io",
+         "Borde": "border-color: #00ff00;"
+      },
+      {
+         "Nombre": "Crumb Run by Droid Dev Solutions",
+         "Informacion": "Pip is a tiny chef with a very fast wheel of cheese. Lean into a corner, pick up speed on the straight and hold your jump just long enough to clear the rolling pin. Come in too hot and you might finish the race without your wheel.",
+         "Desde": "",
+         "Hasta": "2027/01/31 05:01",
+         "URL": "https://droid-dev-solutions.itch.io/crumb-run",
+         "IMG": "https://img.itch.zone/aW1hZ2UvNTg3MzAzNC8zNTY0MDg3MS5wbmc=/347x500/vW52wG.png",
          "Distribuidora": "Itch io",
          "Borde": "border-color: #00ff00;"
       },
