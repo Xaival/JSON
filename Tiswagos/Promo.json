@@ -1,56 +1,6 @@
 {
-   "date_update": "01 Jan 2027 17:00 UTC",
+   "date_update": "02 Jan 2027 08:58 UTC",
    "values": [
-      {
-         "Nombre": "Chroma by Atelier Lumen",
-         "Informacion": "\ud83c\udfa8 Le monde a perdu ses couleurs. Tire-les.",
-         "Desde": "",
-         "Hasta": "2027/01/01",
-         "URL": "https://atelier-lumen.itch.io/chroma",
-         "IMG": "https://img.itch.zone/aW1hZ2UvNTgyMzc0Ny8zNTMyNDUyMy5wbmc=/347x500/JH1pe5.png",
-         "Distribuidora": "Itch io",
-         "Borde": "border-image: linear-gradient(to right, red 75%, yellow 75%) 1;"
-      },
-      {
-         "Nombre": "Spellsmith: Cook the Ash King by AreWeUpYet",
-         "Informacion": "Because a sword won't kill him. But supper might.",
-         "Desde": "",
-         "Hasta": "2027/01/01 20:41",
-         "URL": "https://areweupyet.itch.io/spellsmith",
-         "IMG": "https://img.itch.zone/aW1hZ2UvNTgyODI2Ni8zNTM0MTIxNS5wbmc=/347x500/aOUTUj.png",
-         "Distribuidora": "Itch io",
-         "Borde": "border-image: linear-gradient(to right, red 89%, yellow 89%) 1;"
-      },
-      {
-         "Nombre": "Lightorium by Iago Lorencini Oliveira",
-         "Informacion": "Our first colony had a lovely view of the stars. Briefly.",
-         "Desde": "",
-         "Hasta": "2027/01/02 03:59",
-         "URL": "https://sio-iago.itch.io/lightorium",
-         "IMG": "https://img.itch.zone/aW1hZ2UvNTg1MTMwNC8zNTQ5MjI5Mi5qcGc=/347x500/Gan5OS.jpg",
-         "Distribuidora": "Itch io",
-         "Borde": "border-image: linear-gradient(to right, red 58%, yellow 58%) 1;"
-      },
-      {
-         "Nombre": "Experience Windows 12 Pro . by ahmedpro10",
-         "Informacion": "Windows 12 experience: This project is not intended to infringe on Microsoft's copyrights, with all due respect to them. It's just a Windows 12 experience, getting the most advanced apps, new and impressive designs, a project run with Microsoft's approval, with respect to Itch.io and Microsoft. This is a project to try it yourself\u2014you'll find another .exe file, which is the file to open the app, built using Godot. Rate me and tell me, do you want me to make the game free for a limited time? And maybe Itch.io will offer a discount on my app at some point.",
-         "Desde": "",
-         "Hasta": "2027/01/02 08:08",
-         "URL": "https://ahmedpro10.itch.io/windows12pro",
-         "IMG": "https://img.itch.zone/aW1hZ2UvNTgzNzgyNC8zNTQwMjI1MC5wbmc=/347x500/XIAEPN.png",
-         "Distribuidora": "Itch io",
-         "Borde": "border-image: linear-gradient(to right, red 41%, yellow 41%) 1;"
-      },
-      {
-         "Nombre": "AOMEI Christmas Giveaway",
-         "Informacion": "The Biggest Christmas Carnival Giveaway",
-         "Desde": "",
-         "Hasta": "2027/01/02 09:00",
-         "URL": "https://www.bitsdujour.com/software/aomei-christmas-giveaway/in=today-100-percent",
-         "IMG": "https://bitsdujourblob.blob.core.windows.net/software/screenshot/aomei-christmas-giveaway-mmjqu.png",
-         "Distribuidora": "BitsDuJour",
-         "Borde": "border-image: linear-gradient(to right, red 38%, yellow 38%) 1;"
-      },
       {
          "Nombre": "Macrorit Disk Scanner Pro Edition",
          "Informacion": "Portable tool that scans hard drives and SSDs for bad sectors, including several disks at the same time.",
@@ -59,7 +9,7 @@
          "URL": "https://sharewareonsale.com/s/free-macrorit-disk-scanner-pro-edition-100-discount",
          "IMG": "https:/wp-content/uploads/2027/01/disk-scanner-v8-main.png?9848",
          "Distribuidora": "SharewareOnSale",
-         "Borde": "border-color: #00ff00;"
+         "Borde": "border-image: linear-gradient(to right, red 8%, yellow 8%) 1;"
       },
       {
          "Nombre": "Bone Colletions by No Pulse Creations",
@@ -218,16 +168,6 @@
          "Hasta": "2027/01/05 19:00",
          "URL": "https://prostyjarechy.itch.io/yolka-drive-offline",
          "IMG": "https://img.itch.zone/aW1hZ2UvNTgxMDYwOS8zNTIyMDU2OC5wbmc=/347x500/BQXzz7.png",
-         "Distribuidora": "Itch io",
-         "Borde": "border-color: #00ff00;"
-      },
-      {
-         "Nombre": "Slash Carnival - Free for a limited time by MonsteritosDev",
-         "Informacion": "Behind every smile is a nightmare waiting to unfold.",
-         "Desde": "",
-         "Hasta": "2027/01/05 19:00",
-         "URL": "https://monsteritos.itch.io/slash-carnival",
-         "IMG": "https://img.itch.zone/aW1hZ2UvNTgyNjMzNi8zNTMyNTI5NS5wbmc=/347x500/qIknGC.png",
          "Distribuidora": "Itch io",
          "Borde": "border-color: #00ff00;"
       },
